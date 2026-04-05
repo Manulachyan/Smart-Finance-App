@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Finance App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>💰 Smart Finance Tracker</h1>
+
+  <div class="form">
+    <input id="desc" placeholder="Description">
+    <input id="amount" type="number" placeholder="Amount">
+    <button onclick="addTransaction()">Add</button>
+  </div>
+
+  <h2 id="balance">Balance: ₹0</h2>
+
+  <!-- NEW HISTORY SECTION -->
+  <div class="history">
+    <ul id="list"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
